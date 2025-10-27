@@ -1,0 +1,1182 @@
+<!-- responsive project -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airbnb Navbar Responsive</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans">
+
+    <nav>
+        <header>
+            <div class="flex justify-between p-5">
+                <!-- logo -->
+                <div class="text-3xl w-auto md:w-auto md:texl font-medium text-red-500 px-4 item-center justify-center">
+                    <h1>airbnb</h1>
+                    <!-- anchor tag -->
+                </div>
+                <div class="capitalize w-full sm:w-auto sm:text-center  hidden sm:block text-center md:block ">
+                    <ul class="flex gap-x-5 text-lg sm:gap-x-2">
+                        <i class="fa-sharp-duotone fa-solid fa-house text-2xl"></i>
+                        <li><a href="#"></a>homes</li>
+                        <i class="fa-sharp-duotone fa-solid fa-circle-user text-2xl"></i>
+                        <li><a href="#"></a>experiences</li>
+                        <i class="fa-sharp-duotone fa-solid fa-image text-2xl"></i>
+                        <li><a href="#"></a>services</li>
+                    </ul>
+                </div>
+                <!-- navbar side btn -->
+                <div class="hidden sm:hidden md:block  md:flex-row">
+                    <button class="px-4 py-1 mr-2 sm:mr-1 hover:bg-gray-100 rounded-3xl">become a host</button>
+                    <button class="px-3 py-1 mr-2 sm:mr-1 bg-gray-200 rounded-full">🜨</button>
+                    <button class="px-3 py-1 mr-4 sm:mr-1 bg-gray-200 rounded-full">≣</button>
+                </div>
+                <div class=" md:hidden sm:block text-2xl">≣</div>
+            </div>
+
+            <!-- Large & Medium screens (Main search bar) -->
+            <div class="hidden md:flex mx-auto rounded-full shadow-2xl w-[65%] leading-tight">
+                <div class="w-[30%] hover:bg-gray-200 rounded-4xl py-2 px-4">
+                    <h3 class="font-medium capitalize">where</h3>
+                    <p class="text-gray-600">Search destination</p>
+                </div>
+                <div class="w-[20%] hover:bg-gray-200 rounded-4xl py-2 px-4">
+                    <h3 class="font-medium capitalize">check in</h3>
+                    <p class="text-gray-600">Add dates</p>
+                </div>
+                <div class="w-[20%] hover:bg-gray-200 rounded-4xl py-2 px-4">
+                    <h3 class="font-medium capitalize">check out</h3>
+                    <p class="text-gray-600">Add dates</p>
+                </div>
+                <div class="flex w-[30%] hover:bg-gray-200 rounded-4xl py-2 px-4 justify-between">
+                    <div>
+                        <h3 class="font-medium capitalize">who</h3>
+                        <p class="text-gray-600">guests</p>
+                    </div>
+                    <div class="h-12 w-12 bg-pink-600 rounded-full p-3.5 text-white flex items-center justify-center">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Small screens (Perfectly centered input + icon) -->
+            <div class="flex md:hidden justify-center mt-4">
+                <div
+                    class="relative flex items-center justify-center border border-gray-400 rounded-3xl w-[90%] mx-auto py-2">
+                    <!-- Centered icon + text together -->
+                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                        <i class="fa-solid fa-magnifying-glass text-gray-500 mr-2"></i>
+                        <span class="text-gray-500">Start your search</span>
+                    </div>
+                    <!-- Transparent input to capture clicks -->
+                    <input type="text"
+                        class="w-full outline-none text-center text-gray-700 placeholder-transparent"
+                        placeholder="Start your search" />
+                </div>
+            </div>
+        </header>
+    </nav>
+
+<section class="mt-10 shadow-2xl">
+    <!-- Gurgaon District Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Popular homes in Gurgaon District
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://media.istockphoto.com/id/2163132165/photo/houses-align-a-residential-district-next-to-road.webp?a=1&b=1&s=612x612&w=0&k=20&c=6oBLuB-KMiLkXN5npwXEWx9658OBgO65u6FrJTySi_M="
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1701518035336-a19a649e0c3d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://media.istockphoto.com/id/2154752387/photo/real-estate-concept-business-home-insurance-and-real-estate-protection-real-estate-investment.webp?a=1&b=1&s=612x612&w=0&k=20&c=zYNV4ydq_T7ldqR4v3aIwOshCZqBuEopq4AcFObrBf8="
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1710871399106-9f80e8a70989?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1652469280598-48842f46be29?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1671104695360-2f3f68066748?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- Gautam Budh nagar Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Available in Gautam Budh Nagar this weekend
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1680300960885-c3f36bdf2146?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1745495707630-acb721c28061?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1724763204640-6864e27b178e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1655584163543-3748f61765c2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cmVudGFsJTIwaG91c2UlMjBpbWFnZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1605454958957-8f3502877a46?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1674943668133-8f55fc4a575b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- South Delhi Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Stay in South Delhi
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1756160042365-066b3847801e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1708150869559-8fcd4964bbb4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDB8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1713275324364-163352ffa175?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1692735066631-991d55d4ced8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1759517973131-fcff5a9ecaad?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1716715576632-b7a21ba41008?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- Jaipur Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Available in Jaipur this weekend
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1537370309442-075a68d8fdfd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzJ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1710973150675-77ab41b3f7b6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1652469281665-0ea785b9f743?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1673369818804-07b4352ada67?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1618179452798-125f6706ba56?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1648717118978-f8ac6ce2ed6f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- Dehradun Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Homes in Dehradun
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1757517358293-9646516f2045?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1668015642217-5b2094a367d5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1636057383514-f97ca4926b01?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjJ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1661956593395-36bf09dc5172?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1737253293081-e39a1b8b93d3?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1691039923170-c275e01cce89?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- South Goa Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Available next month in South Goa
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1720719542387-d9dc184fa05d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1753454946157-ed33a9fde7c2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1632757625921-14e39083237f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1647667502916-5a2742b08bed?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1606789902740-311735e54de7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1681044639284-8fa36bcd1958?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- North Goa Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Places to stay in North Goa
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1676834308352-c35f62623104?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjJ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1721614464891-0c21eb7d71b1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjF8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1715513008829-2eb86b787ffa?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjB8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1627383837679-6488f58969d5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1635170154786-6698562ae115?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTZ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1698154040989-59f5b821e988?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTd8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- South East Delhi Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Checkout homes in South East Delhi
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1755695014433-22252ff0987e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1757563636973-6de169b1ac92?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTB8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1726334487986-6f90bfa9e87a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDh8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1587935645051-cfb6659a51a2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1628641538578-03de37a45079?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1632757618656-b59e76604cef?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDV8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+    <!-- Ghaziabad Section -->
+<h1 class="px-9 py-5 text-xl font-medium tracking-tighter">
+  Popular homes in Ghaziabad
+</h1>
+
+<!-- Responsive Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4 px-9 pb-7">
+
+  <!-- Card 1 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1733760124939-5a725420c2e4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDZ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Canacona">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Canacona</h3>
+    <p class="text-sm text-gray-500">Rs4,736 for 2 nights · ⭐4.94</p>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1718526617884-169cf3e98a73?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDR8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Colva">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Colva</h3>
+    <p class="text-sm text-gray-500">Rs6,073 for 2 nights · ⭐4.83</p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1661887292823-f92842e8609d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDJ8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Guest house in Majorda">
+    <h3 class="font-semibold leading-none pt-2">Guest house in Majorda</h3>
+    <p class="text-sm text-gray-500">Rs9,130 for 2 nights · ⭐4.81</p>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1713275324364-163352ffa175?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDN8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Chauri">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Chauri</h3>
+    <p class="text-sm text-gray-500">Rs6,505 for 2 nights · ⭐4.93</p>
+  </div>
+
+  <!-- Card 5 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://images.unsplash.com/photo-1692735066631-991d55d4ced8?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs4,461 for 2 nights · ⭐4.92</p>
+  </div>
+
+  <!-- Card 6 -->
+  <div class="relative aspect-square">
+    <button class="absolute top-2 left-3 bg-white rounded-3xl p-1 font-semibold text-xs">
+      Guest favourite
+    </button>
+    <span class="absolute top-2 right-3 text-2xl text-gray-600">
+      <i class="fa-solid fa-heart"></i>
+    </span>
+    <img class="w-full h-full object-cover rounded-3xl"
+      src="https://plus.unsplash.com/premium_photo-1756160042365-066b3847801e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDF8fHJlbnRhbCUyMGhvdXNlJTIwaW1hZ2VzfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600"
+      alt="Apartment in Varca">
+    <h3 class="font-semibold leading-none pt-2">Apartment in Varca</h3>
+    <p class="text-sm text-gray-500">Rs5,819 for 2 nights · ⭐4.97</p>
+  </div>
+</div>
+
+
+</section>
+
+
+<!-- Footer Section -->
+<div class="bg-gray-50 text-gray-700">
+
+  <!-- Heading -->
+  <h2 class="font-semibold text-2xl px-9 pt-7">
+    Inspiration for future getaways
+  </h2>
+
+  <!-- Top Navigation Tabs -->
+  <div class="px-9 py-5 overflow-x-auto">
+    <ul class="flex gap-5 min-w-max">
+      <li class="hover:underline cursor-pointer">Popular</li>
+      <li class="hover:underline cursor-pointer">Arts & Culture</li>
+      <li class="hover:underline cursor-pointer">Beach</li>
+      <li class="hover:underline cursor-pointer">Mountains</li>
+      <li class="hover:underline cursor-pointer">Outdoors</li>
+      <li class="hover:underline cursor-pointer">Things to do</li>
+    </ul>
+  </div>
+
+  <hr class="border-gray-300">
+
+  <!-- Parent Grid (6 columns on large screens, 2-3 on small) -->
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 px-9 py-10 leading-tight">
+
+    <!-- Column 1 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Dallas</h3><p>Villa rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Kyoto</h3><p>Villa rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Portland</h3><p>Monthly rentals</p></a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Pittasburgh</h3><p>Holiday rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Charleston</h3><p>Villa rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Minneapolis</h3><p>Villa rentals</p></a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Detroit</h3><p>Apartments rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">West Palm Beach</h3><p>Monthly rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Mount Pocono</h3><p>House rentals</p></a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Albuquerque</h3><p>Flat rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">San Juan</h3><p>Cabin rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">San Diego</h3><p>Villa rentals</p></a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 5 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Playa del Carmen</h3><p>Monthly rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Wilmington</h3><p>Holiday rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Oahu</h3><p>Villa rentals</p></a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Column 6 -->
+    <div>
+      <ul>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Madrid</h3><p>Holiday rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold">Key West</h3><p>Flat rentals</p></a>
+        </li>
+        <li class="py-3">
+          <a href="#"><h3 class="font-semibold text-blue-600 hover:underline">Show more</h3></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="border-gray-300">
+
+  <!-- Support / Hosting / Airbnb -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 px-9 pb-10">
+    <!-- Support -->
+    <div>
+      <h3 class="font-semibold text-lg">Support</h3>
+      <p class="py-2">Help Centre</p>
+      <p class="py-2">Get help with a safety issue</p>
+      <p class="py-2">AirCover</p>
+      <p class="py-2">Anti-discrimination</p>
+      <p class="py-2">Disability support</p>
+      <p class="py-2">Cancellation options</p>
+      <p class="py-2">Report neighbourhood concern</p>
+    </div>
+
+    <!-- Hosting -->
+    <div>
+      <h3 class="font-semibold text-lg">Hosting</h3>
+      <p class="py-2">Airbnb your home</p>
+      <p class="py-2">Airbnb your experience</p>
+      <p class="py-2">Airbnb your service</p>
+      <p class="py-2">AirCover for Hosts</p>
+      <p class="py-2">Hosting resources</p>
+      <p class="py-2">Community forum</p>
+      <p class="py-2">Hosting responsibly</p>
+      <p class="py-2">Join a free Hosting class</p>
+      <p class="py-2">Find a co-host</p>
+    </div>
+
+    <!-- Airbnb -->
+    <div>
+      <h3 class="font-semibold text-lg">Airbnb</h3>
+      <p class="py-2">2025 Summer Release</p>
+      <p class="py-2">Newsroom</p>
+      <p class="py-2">Careers</p>
+      <p class="py-2">Investors</p>
+      <p class="py-2">Airbnb emergency stays</p>
+    </div>
+  </div>
+
+  <hr class="border-gray-300">
+
+  <!-- Last Bottom Section -->
+  <div class="flex flex-col sm:flex-row justify-between items-center px-9 py-6 text-sm text-gray-600 gap-4">
+    <p class="text-center sm:text-left">
+      ©2025 Airbnb, Inc. · Privacy · Terms · Sitemap · Company details
+    </p>
+    <div class="flex gap-5 items-center text-lg">
+      <p>🜨 English (IN)</p>
+      <p>INR</p>
+      <span class="hover:text-blue-600"><i class="fa-brands fa-facebook"></i></span>
+      <span class="hover:text-black"><i class="fa-brands fa-x-twitter"></i></span>
+      <span class="hover:text-pink-500"><i class="fa-brands fa-instagram"></i></span>
+    </div>
+  </div>
+
+</div>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
